@@ -11,6 +11,12 @@ No ARCore. No Google Play Services. No telemetry. No network after install.
   <img src="screenshots/example.png" alt="MeasureARr measuring a keyboard at 48.1 cm" width="300">
 </p>
 
+Calibration flow (on the emulator's virtual room camera): measure something, tap Calibrate and give its real length, and later measurements are scaled to match.
+
+| Uncalibrated | Calibrate | Calibrated |
+|:-:|:-:|:-:|
+| <img src="screenshots/measure_uncalibrated.png" width="240"> | <img src="screenshots/calibrate.png" width="240"> | <img src="screenshots/measure_calibrated.png" width="240"> |
+
 ---
 
 ## How it works

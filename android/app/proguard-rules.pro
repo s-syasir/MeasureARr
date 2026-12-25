@@ -12,5 +12,8 @@
 # TFLite — keep inference classes
 -keep class org.tensorflow.lite.** { *; }
 
+# ONNX Runtime, native code looks these up by name over JNI
+-keep class ai.onnxruntime.** { *; }
+
 # MeasureARr native module
 -keep class com.measurearr.** { *; }
